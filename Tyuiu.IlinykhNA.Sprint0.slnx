@@ -4,6 +4,9 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Folder Name="/LabWork1-1/">
+    <Project Path="Lab1-1/Lab1-1.vcxproj" Id="b2ea3403-2c17-4bd4-8ab1-ddd6f1303373" />
+  </Folder>
   <Folder Name="/Task0/">
     <Project Path="Tyuiu.IlinykhNA.Sprint0.Task0.V0/Tyuiu.IlinykhNA.Sprint0.Task0.V0.vcxproj" Id="e24d48a4-f93d-48f7-b033-f1f323434cb8" />
   </Folder>
@@ -34,5 +37,8 @@
     <Project Path="Tyuiu.IlinykhNA.Sprint0.Task6.Lib/Tyuiu.IlinykhNA.Sprint0.Task6.Lib.vcxproj" Id="61244b1b-8974-4d49-a3c2-e1cd86a54dab" />
     <Project Path="Tyuiu.IlinykhNA.Sprint0.Task6.Test/Tyuiu.IlinykhNA.Sprint0.Task6.Test.vcxproj" />
     <Project Path="Tyuiu.IlinykhNA.Sprint0.Task6/Tyuiu.IlinykhNA.Sprint0.Task6.vcxproj" Id="449858d5-80c9-4948-8849-02c626feb983" />
+  </Folder>
+  <Folder Name="/Test/">
+    <Project Path="ConsoleApplication1/ConsoleApplication1.vcxproj" Id="2d30aeda-61a3-4862-ab98-8af9127b500b" />
   </Folder>
 </Solution>

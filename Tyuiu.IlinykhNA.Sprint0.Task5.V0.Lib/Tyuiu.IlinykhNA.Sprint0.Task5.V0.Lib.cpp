@@ -3,7 +3,7 @@
 
 #include "pch.h"
 #include "framework.h"
-#include "/Users/Legion/source/repos/Tyuiu.Cours.cpp/Tyuiu.Cours.cpp.cpp"
+#include "../../Tyuiu.Cours.cpp/Tyuiu.Cours.cpp.cpp"
 
 // TODO: This is an example of a library function
 
